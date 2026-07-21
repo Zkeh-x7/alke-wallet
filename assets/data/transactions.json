@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "type": "Depósito",
+        "description": "Saldo inicial",
+        "amount": 500000,
+        "date": "01-07-2026 10:00"
+    },
+    {
+        "id": 2,
+        "type": "Transferencia",
+        "description": "Transferencia a Camila González",
+        "amount": -25000,
+        "date": "02-07-2026 14:30"
+    }
+]

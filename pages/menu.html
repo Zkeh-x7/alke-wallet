@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Menú principal | Alke Wallet</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../assets/css/styles.css"
+    >
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark wallet-navbar">
+        <div class="container">
+            <a
+                class="navbar-brand wallet-logo"
+                href="./menu.html"
+            >
+                <span class="logo-symbol">AW</span>
+                Alke Wallet
+            </a>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#walletNavigation"
+                aria-controls="walletNavigation"
+                aria-expanded="false"
+                aria-label="Abrir menú"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div
+                class="collapse navbar-collapse"
+                id="walletNavigation"
+            >
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                    <li class="nav-item">
+                        <a
+                            class="nav-link active"
+                            href="./menu.html"
+                        >
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            class="nav-link"
+                            href="./deposit.html"
+                        >
+                            Depositar
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            class="nav-link"
+                            href="./sendmoney.html"
+                        >
+                            Transferir
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a
+                            class="nav-link"
+                            href="./transactions.html"
+                        >
+                            Movimientos
+                        </a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <button
+                            id="logoutButton"
+                            class="btn btn-outline-light"
+                            type="button"
+                        >
+                            Cerrar sesión
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <section class="mb-4">
+            <h1 class="page-title">
+                Hola, <span id="userName">Usuario</span>
+            </h1>
+
+            <div class="card balance-card">
+                <div class="card-body p-5">
+                    <p class="balance-label">
+                        Saldo disponible
+                    </p>
+
+                    <p
+                        id="currentBalance"
+                        class="balance-amount mb-2"
+                    >
+                        $0
+                    </p>
+
+                    <p class="mb-0">
+                        Cuenta digital Alke Wallet
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="h4 fw-bold mb-3">
+                ¿Qué deseas hacer?
+            </h2>
+
+            <div
+                id="actionCards"
+                class="row g-4"
+            >
+                <div class="col-md-4">
+                    <a href="./deposit.html">
+                        <article class="action-card">
+                            <div class="action-icon">↓</div>
+
+                            <h3 class="h5 text-dark">
+                                Depositar dinero
+                            </h3>
+
+                            <p class="text-secondary mb-0">
+                                Agrega fondos a tu cuenta digital.
+                            </p>
+                        </article>
+                    </a>
+                </div>
+
+                <div class="col-md-4">
+                    <a href="./sendmoney.html">
+                        <article class="action-card">
+                            <div class="action-icon">→</div>
+
+                            <h3 class="h5 text-dark">
+                                Enviar dinero
+                            </h3>
+
+                            <p class="text-secondary mb-0">
+                                Realiza una transferencia a tus contactos.
+                            </p>
+                        </article>
+                    </a>
+                </div>
+
+                <div class="col-md-4">
+                    <a href="./transactions.html">
+                        <article class="action-card">
+                            <div class="action-icon">↕</div>
+
+                            <h3 class="h5 text-dark">
+                                Últimos movimientos
+                            </h3>
+
+                            <p class="text-secondary mb-0">
+                                Revisa el historial de tu cuenta.
+                            </p>
+                        </article>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-card mt-4">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h2 class="h4 fw-bold mb-0">
+                    Movimientos recientes
+                </h2>
+
+                <a href="./transactions.html">
+                    Ver todos
+                </a>
+            </div>
+
+            <div id="recentTransactions"></div>
+        </section>
+    </main>
+
+    <footer>
+        Alke Wallet · Proyecto Front-End
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/menu.js"></script>
+</body>
+</html>

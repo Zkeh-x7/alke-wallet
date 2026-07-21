@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Últimos movimientos | Alke Wallet</title>
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        rel="stylesheet"
+        href="../assets/css/styles.css"
+    >
+</head>
+
+<body>
+    <nav class="navbar navbar-dark wallet-navbar">
+        <div class="container">
+            <a
+                class="navbar-brand wallet-logo"
+                href="./menu.html"
+            >
+                <span class="logo-symbol">AW</span>
+                Alke Wallet
+            </a>
+
+            <a
+                class="btn btn-outline-light"
+                href="./menu.html"
+            >
+                Volver
+            </a>
+        </div>
+    </nav>
+
+    <main class="page-container">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+            <h1 class="page-title mb-0">
+                Últimos movimientos
+            </h1>
+
+            <p class="mb-0">
+                Saldo actual:
+                <strong id="transactionsBalance">$0</strong>
+            </p>
+        </div>
+
+        <section class="content-card">
+            <div class="row g-3 mb-4">
+                <div class="col-md-8">
+                    <label
+                        for="transactionSearch"
+                        class="form-label"
+                    >
+                        Buscar movimiento
+                    </label>
+
+                    <input
+                        type="search"
+                        class="form-control"
+                        id="transactionSearch"
+                        placeholder="Buscar por descripción..."
+                    >
+                </div>
+
+                <div class="col-md-4">
+                    <label
+                        for="transactionFilter"
+                        class="form-label"
+                    >
+                        Tipo de movimiento
+                    </label>
+
+                    <select
+                        id="transactionFilter"
+                        class="form-select"
+                    >
+                        <option value="all">
+                            Todos
+                        </option>
+
+                        <option value="deposit">
+                            Depósitos
+                        </option>
+
+                        <option value="transfer">
+                            Transferencias
+                        </option>
+                    </select>
+                </div>
+            </div>
+
+            <div
+                id="transactionsList"
+                class="table-responsive"
+            ></div>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="../assets/js/app.js"></script>
+    <script src="../assets/js/transactions.js"></script>
+</body>
+</html>
