@@ -2,7 +2,7 @@ $(document).ready(function () {
     protectPage();
 
     const userName =
-        localStorage.getItem("userName") || "Usuario";
+        localStorage.getItem("userName") || "Johanna Romero";
 
     $("#userName").text(userName);
 
