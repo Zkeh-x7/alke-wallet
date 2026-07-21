@@ -29,6 +29,7 @@ $(document).ready(function () {
             return;
         }
 
+        // Actualiza el saldo disponible y registra el depósito en el historial.
         const currentBalance = getBalance();
         const newBalance = currentBalance + amount;
 
