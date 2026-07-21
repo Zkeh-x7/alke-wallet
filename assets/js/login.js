@@ -24,7 +24,7 @@ $(document).ready(function () {
 
         if (email === validEmail && password === validPassword) {
             localStorage.setItem("loggedIn", "true");
-            localStorage.setItem("userName", "Usuario Alke");
+            localStorage.setItem("userName", "Johanna Romero");
 
             $("#loginMessage")
                 .hide()
