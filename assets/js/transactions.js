@@ -11,7 +11,9 @@ $(document).ready(function () {
     $("#transactionFilter").on("change", filterTransactions);
 });
 
+// Filtra las transacciones según el texto ingresado y el tipo seleccionado.
 function filterTransactions() {
+    
     const searchText = $("#transactionSearch")
         .val()
         .trim()
